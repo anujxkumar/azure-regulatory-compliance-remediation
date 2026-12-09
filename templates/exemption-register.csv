@@ -1,0 +1,2 @@
+ExemptionName,Initiative,Policy / control,Scope,Category (Waiver/Mitigated),Reason,Compensating control,Owner,Approved by,Created,Review date,Expires
+vng-no-metrics,NIST SP 800-171 R2,Audit diagnostic setting for selected resource types,/subscriptions/<sub>/resourceGroups/<rg>/providers/Microsoft.Network/virtualNetworkGateways/<name>,Waiver,Resource type does not offer the metrics the policy expects,All available gateway log categories sent to Log Analytics,<name>,<name>,<date>,<date>,<date>
