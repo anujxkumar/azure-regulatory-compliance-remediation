@@ -3,6 +3,20 @@
 > **Use this when:** regulatory compliance initiatives have been assigned in Microsoft Defender for Cloud / Azure Policy across several subscriptions and regions, the dashboard is full of non-compliant controls, and you need a repeatable way to fix them (diagnostic settings, activity logs, customer-managed keys, private networking, guest configuration) and to record justified exemptions.
 > **Platforms:** Azure Policy, Microsoft Defender for Cloud, Azure Monitor / Log Analytics, Azure Key Vault, Azure Storage, Managed Disks, Azure Automation, Network Watcher, Azure PowerShell / CLI · **Effort:** 4–8 weeks for a small multi-subscription estate · **Risk:** Low–Medium (most changes are additive; CMK and network lock-down need testing)
 
+**At a glance**
+
+```mermaid
+flowchart LR
+  A["Defender for Cloud<br/>compliance dashboard"] --> B["Failing controls"]
+  B --> C{"Fix type"}
+  C --> D["Quick fix or<br/>remediation task"]
+  C --> E["Azure Policy<br/>deny or DINE"]
+  C --> F["Exemption with<br/>justification"]
+  D --> G["Re-scan and<br/>track score"]
+  E --> G
+  F --> G
+```
+
 ## Contents
 - [Repository contents](#repository-contents)
 - [1. Overview & scope](#1-overview--scope)
