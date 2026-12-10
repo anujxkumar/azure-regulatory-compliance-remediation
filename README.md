@@ -3,6 +3,13 @@
 > **Use this when:** regulatory compliance initiatives have been assigned in Microsoft Defender for Cloud / Azure Policy across several subscriptions and regions, the dashboard is full of non-compliant controls, and you need a repeatable way to fix them (diagnostic settings, activity logs, customer-managed keys, private networking, guest configuration) and to record justified exemptions.
 > **Platforms:** Azure Policy, Microsoft Defender for Cloud, Azure Monitor / Log Analytics, Azure Key Vault, Azure Storage, Managed Disks, Azure Automation, Network Watcher, Azure PowerShell / CLI · **Effort:** 4–8 weeks for a small multi-subscription estate · **Risk:** Low–Medium (most changes are additive; CMK and network lock-down need testing)
 
+> [!NOTE]
+> **In plain words:** Microsoft's compliance dashboard scores your Azure setup against rule books such as security standards, and an existing environment often shows hundreds of red items. This guide is a repeatable way to work through them group by group: fix what's real, prove it with a re-scan, and formally record the few that genuinely don't apply.
+>
+> **Who it helps:** Teams preparing for an audit or cleaning up a failing compliance score.  
+> **What you end up with:** A much greener dashboard, documented exemptions, and evidence you can hand to an auditor.  
+> **Real-world size:** 4–8 weeks for a small estate with several subscriptions. Most fixes are low risk.
+
 **At a glance**
 
 ```mermaid
