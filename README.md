@@ -202,6 +202,16 @@ Scans are asynchronous and can take a long time; compare the before/after CSVs a
 - [ ] Runbooks (e.g. disk public access) scheduled and owned
 - [ ] Remaining items with owners and dates
 
+## Symptoms and error messages this guide helps with
+
+If you searched for one of these, you're in the right place:
+
+- **Azure Policy regulatory compliance score stays low after fixing resources**: Compliance re-evaluates on a schedule; trigger a scan with `Start-AzPolicyComplianceScan`.
+- **"Resource logs in Key Vault should be enabled" and other diagnostic settings findings**: Deploying diagnostic settings at scale.
+- **"Storage accounts should use customer-managed key for encryption"**: CMK setup and when to exempt.
+- **Fixing HIPAA/HITRUST, NIST 800-171 or CMMC controls in Microsoft Defender for Cloud**: Mapping findings to fixes.
+- **When to use a policy exemption instead of a fix**: Exemption categories and expiry.
+
 ## References
 **Microsoft Learn**
 - [Regulatory compliance in Defender for Cloud](https://learn.microsoft.com/azure/defender-for-cloud/regulatory-compliance-dashboard)
